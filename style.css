@@ -1,0 +1,21 @@
+body{
+    color: brown;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+h1{
+    color: aqua;
+    font-size:medium;
+}
+
+.highlight{
+    color: blueviolet;
+}
+
+h2{
+    color: blue;
+    font-size:medium;
+}
+ol,li{
+    color: black;
+}
